@@ -1,0 +1,193 @@
+/* ========================================
+   SUBSCRIBE
+======================================== */
+
+.subscribe {
+  position: relative;
+  z-index: 3;
+  margin-top: 98px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 235px;
+  overflow: visible;
+  background-color: var(--color-coffee);
+}
+
+/* Background */
+
+.subscribe__background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(68, 40, 8, 0.65), rgba(68, 40, 8, 0.65)),
+    url("../../images/promo-bg.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Content */
+
+.subscribe__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.subscribe__inner .eyebrow {
+  display: none;
+}
+
+.subscribe__inner h2 {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-white);
+}
+
+.subscribe__inner > p:not(.eyebrow):not(.subscribe__message) {
+  margin-bottom: 18px;
+  font-size: 20px;
+  color: var(--color-white);
+}
+
+/* Form */
+
+.subscribe__form {
+  display: flex;
+  width: 642px;
+  max-width: 90%;
+  min-height: 66px;
+  overflow: hidden;
+  border-radius: 3px;
+  background-color: var(--color-white);
+}
+
+.subscribe__form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  font-size: 20px;
+}
+
+.subscribe__form input::placeholder {
+  color: #aaa;
+}
+
+.subscribe__form .button {
+  padding: 0 18px;
+  border: none;
+  border-radius: 0;
+  background-color: var(--color-caramel);
+  color: var(--color-dark);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.subscribe__message {
+  margin-top: 8px;
+  font-size: 20px;
+}
+
+/* Coffee cups */
+
+.subscribe__cup {
+  position: absolute;
+  z-index: 5;
+  bottom: -115px;
+  width: 280px;
+  height: auto;
+  pointer-events: none;
+}
+
+.subscribe__cup--left {
+  left: -10px;
+}
+
+.subscribe__cup--right {
+  right: -10px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .subscribe__inner h2 {
+    font-size: 30px;
+  }
+
+  .subscribe__cup {
+    width: 115px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .subscribe {
+    margin-top: 12px;
+    min-height: 280px;
+  }
+
+  .subscribe__inner {
+    padding: 45px 15px 65px;
+  }
+
+  .subscribe__inner h2 {
+    max-width: 350px;
+    font-size: 27px;
+  }
+
+  .subscribe__inner > p:not(.eyebrow):not(.subscribe__message) {
+    max-width: 300px;
+    font-size: 12px;
+  }
+
+  .subscribe__form {
+    max-width: 280px;
+    min-height: 12px;
+  }
+
+  .subscribe__form input {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .subscribe__form .button {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .subscribe__cup {
+    bottom: -45px;
+    width: 85px;
+  }
+}
+
+@media (max-width: 360px) {
+  .subscribe__inner h2 {
+    font-size: 24px;
+  }
+
+  .subscribe__cup {
+    width: 70px;
+  }
+}

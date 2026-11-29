@@ -1,0 +1,19 @@
+
+/* BASE */
+@import "./variables.css";
+@import "./reset.css";
+
+/* COMPONENTS */
+@import "../components/buttons.css";
+@import "../components/header.css";
+@import "../components/cards.css";
+
+/* SECTIONS */
+@import "../sections/hero.css";
+@import "../sections/about.css";
+@import "../sections/menu.css";
+@import "../sections/special.css";
+@import "../sections/promo.css";
+@import "../sections/gallery.css";
+@import "../sections/subscribe.css";
+@import "../sections/footer.css";

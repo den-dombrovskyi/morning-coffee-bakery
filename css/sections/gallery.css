@@ -1,0 +1,224 @@
+/* ========================================
+   GALLERY — A MOMENT OF COFFEE
+======================================== */
+
+.gallery {
+  position: relative;
+  min-height: 574px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  overflow: visible;
+  background-color: var(--color-cream);
+}
+
+/* Section heading */
+
+.gallery .section-heading {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 55px;
+  text-align: center;
+}
+
+.gallery .section-heading .eyebrow {
+  display: none;
+}
+
+.gallery .section-heading h2 {
+  margin-bottom: 12px;
+  font-family: var(--font-heading);
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-coffee);
+}
+
+.gallery .section-heading h2 span {
+  color: var(--color-coffee);
+}
+
+.gallery .section-heading > p:last-child {
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+/* Gallery frame */
+
+.gallery__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  gap: 38px;
+
+  width: 820px;
+  max-width: 100%;
+  min-height: 439px;
+  margin: 0 auto;
+  padding: 58px 20px;
+
+  background: transparent;
+  border: none;
+}
+
+/* Белая рамка — нижний слой */
+.gallery__grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border: 1px solid rgba(249, 192, 106, 0.45);
+  background-color: var(--color-white);
+}
+
+/* Gallery images */
+
+.gallery__item {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 319px;
+  overflow: hidden;
+}
+
+.gallery__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery__item:hover img {
+  transform: scale(1.04);
+}
+
+/* Chocolate decorations */
+
+.gallery__splash {
+  position: absolute;
+  z-index: 1;
+  width: 498px;
+  height: auto;
+  pointer-events: none;
+}
+
+.gallery__splash--left {
+  left: -36px;
+  bottom: -98px;
+}
+
+.gallery__splash--right {
+  top: 66px;
+  right: -2px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .gallery {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .gallery .section-heading h2 {
+    font-size: 40px;
+  }
+
+  .gallery__grid {
+    width: 90%;
+    gap: 20px;
+    min-height: 360px;
+    padding: 35px 18px;
+  }
+
+  .gallery__item {
+    height: 280px;
+  }
+
+  .gallery__splash {
+    width: 290px;
+  }
+  .gallery__splash--left {
+    left: -66px;
+    bottom: -26px;
+  }
+
+  .gallery__splash--right {
+    top: 130px;
+    right: -66px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .gallery {
+    min-height: auto;
+    padding-top: 55px;
+    padding-bottom: 70px;
+  }
+
+  .gallery .section-heading {
+    margin-bottom: 30px;
+    padding: 0 15px;
+  }
+
+  .gallery .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .gallery .section-heading > p:last-child {
+    font-size: 14px;
+  }
+
+  .gallery__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    width: 85%;
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .gallery__item {
+    height: 260px;
+  }
+
+  .gallery__splash {
+    width: 230px;
+  }
+
+  .gallery__splash--left {
+    left: -46px;
+    bottom: -6px;
+  }
+
+  .gallery__splash--right {
+    top: 100px;
+    right: -35px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 360px) {
+  .gallery .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .gallery__grid {
+    width: 90%;
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .gallery__item {
+    height: 230px;
+  }
+}

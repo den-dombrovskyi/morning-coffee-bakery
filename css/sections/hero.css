@@ -1,0 +1,168 @@
+/* ========================================
+   HERO SECTION
+======================================== */
+
+/* Main section */
+
+.hero {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 760px;
+  overflow: hidden;
+  color: var(--color-white);
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(20, 15, 12, 0.82) 0%,
+      rgba(20, 15, 12, 0.55) 43%,
+      rgba(20, 15, 12, 0.08) 100%
+    ),
+    linear-gradient(0deg, rgba(20, 15, 12, 0.35) 0%, transparent 35%),
+    url("../../images/hero-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Hero content */
+
+.hero__container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: min(var(--container-width), calc(100% - 48px));
+  margin: 0 auto;
+  padding-top: 225px;
+  padding-bottom: 135px;
+}
+
+/* Heading */
+
+.hero__heading {
+  max-width: 650px;
+}
+
+.hero__eyebrow {
+  margin-bottom: 4px;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--color-white);
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  color: var(--color-white);
+}
+
+/* Description and button */
+
+.hero__bottom {
+  max-width: 460px;
+}
+
+.hero__description {
+  margin-bottom: 18px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-white);
+}
+
+.hero .hero__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 135px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 1px solid var(--color-caramel);
+  border-radius: 30px;
+  background-color: var(--color-caramel);
+  color: var(--color-dark);
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.hero .hero__button:hover {
+  background-color: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-dark);
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .hero__container {
+    padding-top: 175px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 720px;
+    background-position: 58% center;
+  }
+
+  .hero__container {
+    padding-top: 165px;
+    padding-bottom: 65px;
+  }
+
+  .hero__heading {
+    max-width: 100%;
+  }
+
+  .hero__eyebrow {
+    font-size: 16px;
+  }
+
+  .hero h1 {
+    max-width: 420px;
+    font-size: clamp(43px, 11vw, 58px);
+  }
+
+  .hero__bottom {
+    max-width: 100%;
+  }
+
+  .hero__description {
+    max-width: 390px;
+    font-size: 15px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 400px) {
+  .hero {
+    min-height: 680px;
+  }
+
+  .hero__container {
+    padding-top: 145px;
+    padding-bottom: 50px;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+}

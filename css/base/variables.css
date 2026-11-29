@@ -1,0 +1,14 @@
+:root {
+  --color-cream: #f5ebdd;
+  --color-coffee: #442808;
+  --color-dark: #2b1b14;
+  --color-caramel: #f9c06a;
+  --color-white: #fff9f1;
+  --color-muted: #82766b;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Lora", serif;
+
+  --container-width: 1180px;
+  --section-spacing: 110px;
+}
