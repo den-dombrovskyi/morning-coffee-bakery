@@ -1,6 +1,7 @@
 # MORNING — Coffee & Bakery ☕
 
 A modern, responsive landing page for a coffee shop and bakery.
+🌐 **Live Demo:** [View MORNING website](https://morning-coffee-bakery.netlify.app/)
 
 ## 🌿 About the Project
 
