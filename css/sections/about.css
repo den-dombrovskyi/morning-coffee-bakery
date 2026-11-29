@@ -1,0 +1,177 @@
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+/* Layout */
+
+.about__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+/* Text content */
+
+.about__content {
+  max-width: 560px;
+}
+
+.about__content h2 {
+  max-width: 550px;
+  font-family: var(--font-heading);
+  font-size: clamp(44px, 5vw, 70px);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--color-coffee);
+}
+
+.about__content h2 span {
+  color: #a56d2f;
+}
+
+.about__content > p:not(.eyebrow) {
+  max-width: 540px;
+  margin: 30px 0;
+  color: var(--color-muted);
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+/* About image */
+
+.about__image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: transparent;
+  border-radius: 3px;
+  box-shadow: none;
+}
+
+.about__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  transition: transform 0.6s ease;
+}
+
+.about__image:hover img {
+  transform: scale(1.04);
+}
+
+/* Text link */
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--color-caramel);
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.text-link:hover {
+  color: #a56d2f;
+}
+
+.text-link span {
+  color: #a56d2f;
+  font-size: 20px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .about__inner {
+    gap: 40px;
+  }
+
+  .about__content h2 {
+    font-size: clamp(38px, 5vw, 54px);
+  }
+
+  .about__content > p:not(.eyebrow) {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .about__inner {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .about__content {
+    display: contents;
+  }
+
+  .about__content .eyebrow {
+    margin-bottom: 20px;
+    font-size: 11px;
+  }
+
+  .about__content h2 {
+    font-size: clamp(38px, 10vw, 48px);
+  }
+
+  .about__content > p:not(.eyebrow) {
+    margin: 20px 0 15px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .about__image {
+    aspect-ratio: 1 / 1;
+    order: 1;
+  }
+
+  .about__content .button {
+    order: 2;
+    justify-self: start;
+    margin-top: 0;
+  }
+}
+
+/* Coffee splash decoration */
+
+.about {
+  position: relative;
+}
+
+.about__decoration {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  bottom: -36px;
+  width: 350px;
+  pointer-events: none;
+}
+
+.about__decoration img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Mobile decoration */
+
+@media (max-width: 600px) {
+  .about__decoration {
+    display: block;
+    left: 0;
+    right: auto;
+    bottom: 16px;
+    width: 140px;
+  }
+}

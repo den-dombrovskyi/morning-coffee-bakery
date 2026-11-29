@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MORNING — freshly brewed coffee, delicious pastries and better mornings."
+    />
+    <meta name="theme-color" content="#F5EBDD" />
+    <title>MORNING — Coffee & Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/base/main.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header" id="home">
+      <div class="container header__inner">
+        <a class="logo" href="#home">MORNING</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="main-navigation">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact Us</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__login" href="#contact">Sign In</a>
+          <a class="header__signup" href="#contact">SignUp</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__heading">
+            <p class="hero__eyebrow">We've got your morning covered with</p>
+
+            <h1>Coffee &amp; Bakery</h1>
+          </div>
+
+          <div class="hero__bottom">
+            <p class="hero__description">
+              It is best to start your day with a cup of coffee. Discover the
+              best flavours coffee you will ever have. We provide the best for
+              our customers.
+            </p>
+
+            <a class="button hero__button" href="#menu"> Order Now </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about section" id="about">
+        <div class="container about__inner">
+          <div class="about__content">
+            <!-- <p class="eyebrow">OUR STORY</p> -->
+
+            <h2>Discover the best <span>coffee</span></h2>
+
+            <p>
+              At MORNING, we believe every great day begins with a little moment
+              of pleasure. Freshly brewed coffee, delicious pastries and a warm
+              atmosphere make every visit special. Take a break, enjoy your
+              favorite flavors and make yourself at home.
+            </p>
+
+            <a class="button" href="#menu">Learn More</a>
+          </div>
+
+          <div class="about__image">
+            <img
+              src="images/about-beans.png"
+              alt="Coffee beans arranged in the shape of a heart"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="about__decoration" aria-hidden="true">
+          <img src="images/coffee_blast-about.png" alt="" />
+        </div>
+      </section>
+
+      <!-- MENU -->
+      <section class="menu section" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Enjoy a new blend of <span>coffee style</span></h2>
+            <p>
+              Explore all flavours of coffee with us. There is always a new cup
+              worth experiencing.
+            </p>
+          </div>
+
+          <div class="menu__grid">
+            <article class="menu-card">
+              <img
+                class="menu-card__image"
+                src="images/menu-cappuccino.png"
+                alt="Cappuccino with latte art"
+                loading="lazy"
+              />
+
+              <div class="menu-card__content">
+                <h3>Cappuccino</h3>
+                <p>Coffee 50% | Milk 50%</p>
+                <span class="menu-card__price">$8.50</span>
+                <a class="button" href="#contact">Order Now</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <img
+                class="menu-card__image"
+                src="images/menu-chai-latte.png"
+                alt="Chai latte in a glass cup"
+                loading="lazy"
+              />
+
+              <div class="menu-card__content">
+                <h3>Chai Latte</h3>
+                <p>Coffee 50% | Milk 50%</p>
+                <span class="menu-card__price">$8.50</span>
+                <a class="button" href="#contact">Order Now</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <img
+                class="menu-card__image"
+                src="images/menu-macchiato.png"
+                alt="Macchiato in a transparent glass cup"
+                loading="lazy"
+              />
+
+              <div class="menu-card__content">
+                <h3>Macchiato</h3>
+                <p>Coffee 50% | Milk 50%</p>
+                <span class="menu-card__price">$8.50</span>
+                <a class="button" href="#contact">Order Now</a>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <img
+                class="menu-card__image"
+                src="images/menu-espresso.png"
+                alt="Espresso served with coffee beans"
+                loading="lazy"
+              />
+
+              <div class="menu-card__content">
+                <h3>Espresso</h3>
+                <p>Coffee 50% | Milk 50%</p>
+                <span class="menu-card__price">$8.50</span>
+                <a class="button" href="#contact">Order Now</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu__decoration" aria-hidden="true">
+          <img src="images/chocolate-splash-right.png" alt="" />
+        </div>
+      </section>
+
+      <!-- SPECIAL -->
+      <section class="special section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>What Makes Us <span>Special?</span></h2>
+            <p>We don't just make your coffee, we make your day!</p>
+          </div>
+
+          <div class="special__grid">
+            <article class="special-card">
+              <div class="special-card__icon">
+                <img src="images/freshly-roasted.png" alt="" loading="lazy" />
+              </div>
+              <h3>Freshly Roasted</h3>
+              <p>Fresh beans,<br />full of flavour</p>
+            </article>
+
+            <article class="special-card">
+              <div class="special-card__icon">
+                <img src="images/premium-quality.png" alt="" loading="lazy" />
+              </div>
+              <h3>Premium Quality</h3>
+              <p>Carefully selected<br />coffee beans</p>
+            </article>
+
+            <article class="special-card">
+              <div class="special-card__icon">
+                <img src="images/made-with-care.png" alt="" loading="lazy" />
+              </div>
+              <h3>Made with Care</h3>
+              <p>Every cup prepared<br />with passion</p>
+            </article>
+
+            <article class="special-card">
+              <div class="special-card__icon">
+                <img src="images/fair-prices.png" alt="" loading="lazy" />
+              </div>
+              <h3>Fair Prices</h3>
+              <p>Great coffee<br />at a fair price</p>
+            </article>
+          </div>
+
+          <div class="special__footer">
+            <p>Your perfect coffee moment starts here</p>
+            <h3>Discover your new favourite.</h3>
+            <a class="button" href="#menu">Explore Our Menu</a>
+          </div>
+        </div>
+
+        <img
+          class="special__splash special__splash--left"
+          src="images/chocolate-splash-left.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+      </section>
+
+      <!-- PROMO -->
+      <section class="promo">
+        <img
+          class="promo__background"
+          src="images/promo-bg.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+
+        <div class="promo__overlay"></div>
+
+        <div class="container promo__content">
+          <p class="eyebrow">A LITTLE JOY IN EVERY CUP</p>
+          <h2>Make Every<br />Morning Special</h2>
+          <p>
+            Freshly brewed coffee and freshly baked treats to make your morning
+            better.
+          </p>
+          <a class="button button--light" href="#menu">Explore Our Menu</a>
+        </div>
+
+        <img
+          class="promo__beans"
+          src="images/promo-beans.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+
+        <img
+          class="promo__cup"
+          src="images/promo-cup.png"
+          alt="MORNING takeaway coffee cup"
+          loading="lazy"
+        />
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery section" id="gallery">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">LITTLE MOMENTS</p>
+            <h2>A Moment of <span>Coffee</span></h2>
+            <p>Freshly brewed coffee, warm pastries, and slow mornings.</p>
+          </div>
+
+          <div class="gallery__grid">
+            <div class="gallery__item gallery__item--large">
+              <img
+                src="images/gallery-coffee.png"
+                alt="Freshly brewed coffee with latte art"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="gallery__item">
+              <img
+                src="images/gallery-pastries.png"
+                alt="Freshly baked golden croissants"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="gallery__item">
+              <img
+                src="images/gallery-cafe.png"
+                alt="Warm and welcoming coffee shop interior"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+
+        <img
+          class="gallery__splash gallery__splash--left"
+          src="images/chocolate-splash-left.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+
+        <img
+          class="gallery__splash gallery__splash--right"
+          src="images/chocolate-splash-right.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+      </section>
+
+      <!-- SUBSCRIBE -->
+      <section class="subscribe">
+        <div class="subscribe__background"></div>
+
+        <img
+          class="subscribe__cup subscribe__cup--left"
+          src="images/subscribe-cup-left.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+
+        <div class="container subscribe__inner">
+          <p class="eyebrow">STAY CONNECTED</p>
+          <h2>Subscribe to get the Latest News</h2>
+          <p>
+            Don't miss out on our latest news, updates, tips and special offers.
+          </p>
+
+          <form class="subscribe__form">
+            <label class="visually-hidden" for="email">
+              Your email address
+            </label>
+
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Enter your mail"
+              autocomplete="email"
+              required
+            />
+
+            <button class="button button--light" type="submit">
+              Subscribe
+            </button>
+          </form>
+
+          <p class="subscribe__message" aria-live="polite"></p>
+        </div>
+
+        <img
+          class="subscribe__cup subscribe__cup--right"
+          src="images/subscribe-cup-right.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="footer__background"></div>
+
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--footer" href="#home">MORNING</a>
+
+          <p>Fresh coffee. Fresh pastries. Better mornings.</p>
+          <p>
+            Start your day with carefully brewed coffee, freshly baked treats
+            and a warm atmosphere.
+          </p>
+
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#menu">Our Menu</a>
+          <a href="#about">About Us</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+
+        <div class="footer__column">
+          <h3>Information</h3>
+          <a href="#about">Our Story</a>
+          <a href="#special">Why MORNING</a>
+          <a href="#contact">FAQ</a>
+          <a href="#contact">Privacy Policy</a>
+        </div>
+
+        <div class="footer__column">
+          <h3>Contact Us</h3>
+          <span><strong>Address:</strong> Zaporizhzhia, Ukraine</span>
+          <span><strong>Phone:</strong> +380 XX XXX XX XX</span>
+          <span><strong>Email:</strong> hello@morning.coffee</span>
+          <span><strong>Website:</strong> morning.coffee</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
